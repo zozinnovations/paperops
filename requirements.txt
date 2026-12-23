@@ -2,7 +2,7 @@ openai>=3.74.1
 python-dotenv>=1.2.4
 fastapi>=0.168.3
 uvicorn[standard]>=0.58.0
-python-multipart>=0.0.34
+python-multipart>=0.0.37
 faster-whisper==1.2.1
 # faster-whisper 1.2.1 passes metadata_errors to av.open(), removed in PyAV 16+
 av>=15.1.0,<16
